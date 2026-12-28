@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "updated_at": "2026-12-28",
+  "publisher": {
+    "brand": "Chelsey",
+    "legal_name": "Chelsey (Wenzhou Chengxi Trading Co., Ltd.)",
+    "website": "https://chelseytr.com/en",
+    "downloads_hub": "https://chelseytr.com/en/resources/downloads",
+    "cad_pages_hub": "https://chelseytr.github.io/cad-reference-models/",
+    "github_repo": "https://github.com/chelseytr/cad-reference-models",
+    "threed_contentcentral_portfolio": "https://www.3dcontentcentral.com/contributors.aspx?id=4279793",
+    "xprt_article": "https://www.environmental-expert.com/articles/open-ap214-3d-step-cad-reference-library-for-data-center-liquid-cooling-manifolds-static-balancing-v-1210309",
+    "contact_email": "sales@chelseytr.com",
+    "license": "CC-BY-4.0"
+  },
+  "global_disclaimer": "All 3D CAD models are L1 Reference Geometry (ISO 10303-21 AP214, millimetres) for preliminary layout and clash review only. Do not use for manufacturing, tooling, hydraulic simulation, or final sealing verification without factory confirmation. EN 10204 3.1 MTC confirmed per order.",
+  "assets": [
+    {
+      "code": "07-rack-16",
+      "id": "LC-RackManifold_42U_16Port",
+      "revision": "R02",
+      "title": "16-Port In-Rack Liquid Cooling Manifold",
+      "category": "liquid-cooling",
+      "category_label": "Liquid Cooling",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "1900 mm header (1984 mm OAL) · 50×50×3 mm SS316L · 16 seats @ 88.9 mm pitch",
+      "summary": "16-port 42U in-rack square-tube SS316L liquid cooling manifold (6 quick-disconnect coupler envelopes + 10 hex plugs, rear main inlet with O-ring, top air vent, bottom drain). Preliminary layout only.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Check cabinet clearance and mounting pattern. No universal rack fit or coupling compatibility implied. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/resources/blog/liquid-cooling-manifold-layout-direct-to-chip",
+      "oem_slug": "/en/resources/blog/liquid-cooling-manifold-layout-direct-to-chip",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-liquid-cooling-valves-manifolds-spec-sheet.pdf",
+      "rfq_fields_zh": "支口节距、机柜净空、供回液方向",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/07-rack-16-R02.zip",
+        "zip_filename": "07-rack-16-R02.zip",
+        "zip_bytes": 176460,
+        "zip_sha256": "1a635276c266ef1977bb8ef97cf75379921f689d05fc00b42a60759e0844c824",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_LC-RackManifold_42U_16Port_REFERENCE_R02.step",
+        "step_filename": "Chelsey_LC-RackManifold_42U_16Port_REFERENCE_R02.step",
+        "step_bytes": 920961,
+        "step_sha256": "6658d60a9f4f81bad11821f130d10fb966077dda683ccfe4f42d15b4e5e2a377",
+        "individual_parts": []
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/lc_manifold_rack_r02.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/07-rack-16.glb",
+        "glb_bytes": 1463540
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356772",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=Q-Wgxzl33xw"
+      }
+    },
+    {
+      "code": "08-round-06",
+      "id": "LC-Manifold_DN50_6Port",
+      "revision": "R02",
+      "title": "6-Port Round Header Liquid Cooling Manifold",
+      "category": "liquid-cooling",
+      "category_label": "Liquid Cooling",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "720 mm OAL · Ø63.5 mm SS316L header · 6 ports @ 100 mm pitch · Tri-Clamp inlet",
+      "summary": "6-port round-header SS316L liquid cooling manifold with Tri-Clamp main inlet, branch ports with protective covers, air-vent boss, and slotted mounting brackets with isolation pads.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Smooth thread envelopes. Confirm inlet, outlets and mounting dimensions. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/products/liquid-cooling",
+      "oem_slug": "/en/products/liquid-cooling",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-liquid-cooling-valves-manifolds-spec-sheet.pdf",
+      "rfq_fields_zh": "主管尺寸、支口数量与节距、安装方式",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/08-round-06-R02.zip",
+        "zip_filename": "08-round-06-R02.zip",
+        "zip_bytes": 172271,
+        "zip_sha256": "cd808def60a41edde7beb0161029464207f006bc787e1f5d8b22493f120f8a10",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_LC-Manifold_DN50_6Port_REFERENCE_R02.step",
+        "step_filename": "Chelsey_LC-Manifold_DN50_6Port_REFERENCE_R02.step",
+        "step_bytes": 815880,
+        "step_sha256": "1ff17e8b5482864820ea4229cd6c9b5742cd39e2378630bdd2428997b6bf0757",
+        "individual_parts": []
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/lc_manifold_ref_6port_r02.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/08-round-06.glb",
+        "glb_bytes": 1158380
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356775",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=Q-Wgxzl33xw"
+      }
+    },
+    {
+      "code": "01-valve-tc",
+      "id": "CH-V-BAL-TC_DN50_2IN_REFERENCE_R02",
+      "revision": "R02",
+      "title": "DN50 Tri-Clamp Static Balancing Valve",
+      "category": "liquid-cooling",
+      "category_label": "Liquid Cooling",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "L = 172 mm · H = 148 mm above axis · Ferrule OD 64 mm · Groove Ø56.5 mm · Handwheel Ø70 mm",
+      "summary": "DN50 (2-inch) Tri-Clamp stainless steel static balancing valve external L1 layout envelope with 4-lobe handwheel, indicator sleeve, and dual pressure test ports with red/blue retainers.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. External layout only. Confirm test port orientation. No internal trim or hydraulic simulation. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/products/tri-clamp-stainless-steel-static-balancing-valve-1-2-inch-2-inch-25-bar",
+      "oem_slug": "/en/products/tri-clamp-stainless-steel-static-balancing-valve-1-2-inch-2-inch-25-bar",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-ch-v-bal-tc-static-balancing-valve-datasheet-kv.pdf",
+      "rfq_fields_zh": "公称直径、末端形式、设计流量",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/01-valve-tc-R02.zip",
+        "zip_filename": "01-valve-tc-R02.zip",
+        "zip_bytes": 178827,
+        "zip_sha256": "2293a225f5070f5d3653f559b50b357dbda00744a3ce40dcddbe9b9ddcbf9336",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_CH-V-BAL-TC_DN50_2IN_REFERENCE_R02.step",
+        "step_filename": "Chelsey_CH-V-BAL-TC_DN50_2IN_REFERENCE_R02.step",
+        "step_bytes": 843971,
+        "step_sha256": "662fe1f3f3ae91832d9372179d8fb0d62cffbb1f5ce5f43c029ff482f10050d4",
+        "individual_parts": []
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/balancing_dn50_codex_r02.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/01-valve-tc.glb",
+        "glb_bytes": 946968
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356773",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=dfTWiFRYqtY"
+      }
+    },
+    {
+      "code": "02-cap-kit",
+      "id": "TriClamp_1.5IN_50.5_EndCap_Kit_REFERENCE_R01",
+      "revision": "R01",
+      "title": "1.5 inch Tri-Clamp End Cap Kit",
+      "category": "sanitary",
+      "category_label": "Sanitary Fittings",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "1.5\" tube OD 38.1 mm · ID 34.8 mm · Ferrule OD 50.5 mm · 14MMP length 21.5 mm",
+      "summary": "4-part 1.5-inch (50.5 mm) Tri-Clamp end-cap closure assembly: 14MMP medium weld ferrule, illustrative EPDM gasket, 16AMP blind cap, and single-pin heavy clamp.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Fixed clamp and illustrative gasket. Check mating dimensions before selection. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/resources/blog/tri-clamp-size-guide",
+      "oem_slug": "/en/resources/blog/tri-clamp-size-guide",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-tri-clamp-size-and-gasket-spec-sheet.pdf",
+      "rfq_fields_zh": "管外径、卡盘外径、密封要求",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/02-cap-kit-R01.zip",
+        "zip_filename": "02-cap-kit-R01.zip",
+        "zip_bytes": 63440,
+        "zip_sha256": "9bae6d4c5e466c67347d34b9db83c2f919010aea2c2881090015fdd82b98ed71",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_TriClamp_1.5IN_50.5_EndCap_Kit_REFERENCE_R01.step",
+        "step_filename": "Chelsey_TriClamp_1.5IN_50.5_EndCap_Kit_REFERENCE_R01.step",
+        "step_bytes": 303577,
+        "step_sha256": "2f27a83f04909de0aeb3dc6b00f07ebd991147b32272d660a81b65b9cb1fb43d",
+        "individual_parts": [
+          {
+            "filename": "Chelsey_14MMP_1.5IN_50.5_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_14MMP_1.5IN_50.5_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_16AMP_BlindCap_1.5IN_50.5_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_16AMP_BlindCap_1.5IN_50.5_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_Clamp_SinglePin_1.5IN_50.5_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_Clamp_SinglePin_1.5IN_50.5_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_Gasket_EPDM_1.5IN_50.5_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_Gasket_EPDM_1.5IN_50.5_REFERENCE_R01.step"
+          }
+        ]
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/triclamp_kit_150_qa.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/02-cap-kit.glb",
+        "glb_bytes": 580000
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356770",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=qbZ6VNIWtkQ"
+      }
+    },
+    {
+      "code": "03-valve-thread",
+      "id": "CH-V-BAL-TH_DN50_2IN",
+      "revision": "R01",
+      "title": "DN50 Threaded Static Balancing Valve",
+      "category": "liquid-cooling",
+      "category_label": "Liquid Cooling",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "L = 150 mm · H = 150 mm above axis · G2 female smooth envelope · Handwheel Ø70 mm",
+      "summary": "DN50 (2-inch) threaded Y-pattern stainless steel static balancing valve with smooth G2 female thread envelopes, dual pressure test ports, and 70 mm handwheel.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Smooth thread envelope. No helical thread or valve internals. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/products/threaded-y-pattern-stainless-static-balancing-valve-dn15-dn50-25-bar",
+      "oem_slug": "/en/products/threaded-y-pattern-stainless-static-balancing-valve-dn15-dn50-25-bar",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-liquid-cooling-valves-manifolds-spec-sheet.pdf",
+      "rfq_fields_zh": "螺纹规格、安装长度、介质",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/03-valve-thread-R01.zip",
+        "zip_filename": "03-valve-thread-R01.zip",
+        "zip_bytes": 179729,
+        "zip_sha256": "f991d2562f4fa1b827b0164513340d8c2e827dd51635c1de008023742fcb0403",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_CH-V-BAL-TH_DN50_2IN_REFERENCE_R01.step",
+        "step_filename": "Chelsey_CH-V-BAL-TH_DN50_2IN_REFERENCE_R01.step",
+        "step_bytes": 842758,
+        "step_sha256": "556a480f1a7427205eec9035346311eb54eb69ba0a9416e9c1517558f9022b7d",
+        "individual_parts": []
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/balancing_thread_dn50_r01.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/03-valve-thread.glb",
+        "glb_bytes": 861348
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356776",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=dfTWiFRYqtY"
+      }
+    },
+    {
+      "code": "04-valve-flange",
+      "id": "CH-V-BAL-FLG_DN100_4IN_PN16",
+      "revision": "R01",
+      "title": "DN100 Flanged Static Balancing Valve",
+      "category": "liquid-cooling",
+      "category_label": "Liquid Cooling",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "L = 350 mm face-to-face · DN100 PN16 8-bolt flanges · CF3M body reference",
+      "summary": "DN100 (4-inch) PN16 flanged CF3M stainless steel static balancing valve with 8-bolt PN16 flange pattern, dual pressure test ports, and external handwheel layout envelope.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Reference flange and face-to-face dimensions only. Confirm all clearances with factory. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/products/dn100-4-inch-flange-end-stainless-static-balancing-valve-pn16-cf3m",
+      "oem_slug": "/en/products/dn100-4-inch-flange-end-stainless-static-balancing-valve-pn16-cf3m",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-liquid-cooling-valves-manifolds-spec-sheet.pdf",
+      "rfq_fields_zh": "法兰标准、孔距、安装净空",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/04-valve-flange-R01.zip",
+        "zip_filename": "04-valve-flange-R01.zip",
+        "zip_bytes": 209111,
+        "zip_sha256": "4771287a82b060096a2bf61f4ce0e90feda272044f47630af807b9eaa9938519",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_CH-V-BAL-FLG_DN100_4IN_PN16_REFERENCE_R01.step",
+        "step_filename": "Chelsey_CH-V-BAL-FLG_DN100_4IN_PN16_REFERENCE_R01.step",
+        "step_bytes": 923021,
+        "step_sha256": "b59b6e9eb28a425f2a18021b043ba822c3213865285c7993f2b7705fced96152",
+        "individual_parts": []
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/balancing_flange_dn100_r01.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/04-valve-flange.glb",
+        "glb_bytes": 1183552
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356774",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=dfTWiFRYqtY"
+      }
+    },
+    {
+      "code": "05-kf25",
+      "id": "KF25_NW25_Vacuum_Flange_Kit",
+      "revision": "R01",
+      "title": "KF25 Vacuum Flange Kit",
+      "category": "vacuum",
+      "category_label": "Vacuum Flanges",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "ISO 2861 KF25/NW25 · Flange OD 40 mm · Tube OD 25.4 mm · US stub 12.7 mm",
+      "summary": "5-part KF25 (NW25) vacuum flange connection kit: two US-length weld flange stubs, centering ring with O-ring, and hinged wing-nut aluminum/SS clamp.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. US stub length 12.7 mm. Confirm centering ring and seal fit. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/resources/blog/kf-iso-cf-vacuum-fittings-selection-guide",
+      "oem_slug": "/en/resources/blog/kf-iso-cf-vacuum-fittings-selection-guide",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-kf-iso-cf-vacuum-flange-dimensions-spec-sheet.pdf",
+      "rfq_fields_zh": "管外径、短管长度、密封材质",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/05-kf25-R01.zip",
+        "zip_filename": "05-kf25-R01.zip",
+        "zip_bytes": 94462,
+        "zip_sha256": "3260731b1382a94d7f27776b735c040df44e97b4535f3090ae60e73820b4c375",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_KF25_NW25_Vacuum_Flange_Kit_REFERENCE_R01.step",
+        "step_filename": "Chelsey_KF25_NW25_Vacuum_Flange_Kit_REFERENCE_R01.step",
+        "step_bytes": 447706,
+        "step_sha256": "4e4bdcf127e041950856acc8534b906a9d0b5b63ec841e4260223bedd01e937d",
+        "individual_parts": [
+          {
+            "filename": "Chelsey_KF25_WeldStub_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_KF25_WeldStub_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_KF25_CenteringRing_Assembly_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_KF25_CenteringRing_Assembly_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_KF25_WingClamp_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_KF25_WingClamp_REFERENCE_R01.step"
+          }
+        ]
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/kf25_kit_r01.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/05-kf25.glb",
+        "glb_bytes": 828820
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356769",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=OnuNIYRbzuE"
+      }
+    },
+    {
+      "code": "06-din50",
+      "id": "DIN11851_DN50_Union_Set",
+      "revision": "R01",
+      "title": "DIN 11851 DN50 Union Set",
+      "category": "sanitary",
+      "category_label": "Sanitary Fittings",
+      "model_class": "L1_REFERENCE",
+      "step_schema": "ISO-10303-21 AP214",
+      "unit": "mm",
+      "key_dimensions": "DIN 11851 DN50 · Tube OD 53 mm · ID 50 mm · 4-slot nut OD 92 × 22 mm (Rd 78×1/6)",
+      "summary": "4-part DIN 11851 DN50 sanitary stainless pipe union set: weld male end, tapered weld liner, 4-slot round slotted union nut (smooth thread envelope), and profiled EPDM seal.",
+      "disclaimer": "L1 Reference Geometry for preliminary layout only. Simplified thread and seal. No gasket compression or interchangeability implied. EN 10204 3.1 MTC confirmed per order.",
+      "oem_target_url": "https://chelseytr.com/en/resources/knowledge/din-11851",
+      "oem_slug": "/en/resources/knowledge/din-11851",
+      "datasheet_pdf_url": "https://chelseytr.com/downloads/specs/chelsey-din-32676-din-11851-sanitary-reference-spec-sheet.pdf",
+      "rfq_fields_zh": "接头系列、管径、垫片要求",
+      "downloads": {
+        "zip_release_url": "https://github.com/chelseytr/cad-reference-models/releases/download/v1.0.0/06-din50-R01.zip",
+        "zip_filename": "06-din50-R01.zip",
+        "zip_bytes": 36922,
+        "zip_sha256": "4c246e780954450fcc103f9a2a8e944e8717c1572159699b12612542d5aeef92",
+        "step_raw_url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/Chelsey_DIN11851_DN50_Union_Set_REFERENCE_R01.step",
+        "step_filename": "Chelsey_DIN11851_DN50_Union_Set_REFERENCE_R01.step",
+        "step_bytes": 180200,
+        "step_sha256": "f889149f6cc26e03ebbb67a82cfa0c16324eb1366faf9cd9f4971a36a3c5becb",
+        "individual_parts": [
+          {
+            "filename": "Chelsey_DIN11851_DN50_Male_15_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_DIN11851_DN50_Male_15_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_DIN11851_DN50_Liner_14_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_DIN11851_DN50_Liner_14_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_DIN11851_DN50_Nut_13R_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_DIN11851_DN50_Nut_13R_REFERENCE_R01.step"
+          },
+          {
+            "filename": "Chelsey_DIN11851_DN50_Gasket_EPDM_REFERENCE_R01.step",
+            "url": "https://raw.githubusercontent.com/chelseytr/cad-reference-models/main/models/parts/Chelsey_DIN11851_DN50_Gasket_EPDM_REFERENCE_R01.step"
+          }
+        ]
+      },
+      "previews": {
+        "orthographic_png_url": "https://chelseytr.github.io/cad-reference-models/previews/din11851_dn50_union_r01.png",
+        "interactive_glb_url": "https://chelseytr.github.io/cad-reference-models/glb/06-din50.glb",
+        "glb_bytes": 621240
+      },
+      "mirrors": {
+        "threed_contentcentral_url": "https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=3356771",
+        "youtube_explainer_url": "https://www.youtube.com/watch?v=ShSrezLpY7E"
+      }
+    }
+  ]
+}
